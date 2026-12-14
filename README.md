@@ -19,8 +19,11 @@ PTR aborda os fundamentos e a prática de roteamento e transporte em redes de co
 | 02 | [Configuração básica de roteadores no PNetLab](labs/lab02.md) | Configuração inicial de roteador Cisco, SSH, endereçamento IP | ✅ Concluído |
 | 03 | [Multicast IP com PIM-DM em topologia controlada](labs/lab03.md) | Roteamento multicast (PIM Dense Mode), IGMP | ⚠️ Parcial — pendência na entrega fim a fim do tráfego multicast |
 | 04 | [RIPv2 e Análise de Convergência](labs/lab04.md) | RIPv2, convergência de rede após falha de enlace | ✅ Concluído |
-| 12 | [Implementação de WAF com ModSecurity e OWASP CRS](labs/lab12.pdf) | Nginx como proxy reverso com ModSecurity e OWASP CRS; fluxo HTTP legítimo e auditoria | ✅ Concluído |
-| 13 | [Testes de Ataques Web e Análise de Logs no WAF](labs/lab13.pdf) | SQL Injection, XSS e Path Traversal bloqueados (HTTP 403); correlação dos logs do Nginx e do ModSecurity | ✅ Concluído |
+| 10 | [Firewall de Filtragem de Pacotes (stateless) com iptables](labs/lab10.md) | Roteamento com `ip_forward`, `tcpdump`, política `FORWARD DROP` | ⚠️ Parcial — remontado a partir dos prints; sem evidências das regras explícitas |
+| 11 | [Firewall Stateful com iptables e conntrack](labs/lab11.md) | Regras `ESTABLISHED,RELATED` e `NEW`; comparação com o filtro stateless | ✅ Concluído |
+| 12 | [Implementação de WAF com ModSecurity e OWASP CRS](labs/lab12.md) | Nginx como proxy reverso com ModSecurity e OWASP CRS; fluxo HTTP legítimo e auditoria | ✅ Concluído |
+| 13 | [Testes de Ataques Web e Análise de Logs no WAF](labs/lab13.md) | SQL Injection, XSS e Path Traversal bloqueados (HTTP 403); correlação dos logs do Nginx e do ModSecurity | ✅ Concluído |
+| 14 | [Detecção de Intrusão com Suricata (IDS)](labs/lab14.md) | Suricata 7 com regras Emerging Threats; instalação e diário de erros | ⚠️ Parcial — IDS em execução, sem alertas coletados |
 
 📝 Material de apoio: [Notas de aula — RIP e roteamento dinâmico](labs/notas-aula-rip.md) (inclui gravação da aula)
 
@@ -34,16 +37,21 @@ PTR aborda os fundamentos e a prática de roteamento e transporte em redes de co
 │   ├── lab02.md
 │   ├── lab03.md
 │   ├── lab04.md
-│   ├── lab12.pdf
-│   └── lab13.pdf
+│   ├── lab10.md
+│   ├── lab11.md
+│   ├── lab12.md
+│   ├── lab13.md
+│   ├── lab14.md
+│   └── (PDFs originais dos Labs 12 e 13)
 └── assets/
     ├── lab01/   # capturas de tela do Laboratório 01
     ├── lab02/   # capturas de tela do Laboratório 02
     ├── lab03/   # capturas de tela do Laboratório 03
-    └── lab04/   # capturas de tela do Laboratório 04
+    ├── lab04/   # capturas de tela do Laboratório 04
+    └── lab10/ … lab14/   # capturas de tela dos Laboratórios 10 a 14
 ```
 
-Cada relatório em `labs/` foi convertido para Markdown a partir dos relatórios originais em `.docx`, mantendo objetivos, topologia, configurações aplicadas, evidências de teste e conclusões de cada laboratório. Os relatórios dos Laboratórios 12 e 13 estão disponíveis em PDF.
+Cada relatório em `labs/` foi convertido para Markdown a partir dos relatórios originais em `.docx`, mantendo objetivos, topologia, configurações aplicadas, evidências de teste e conclusões de cada laboratório. Os relatórios dos Laboratórios 12 e 13 também estão em PDF (`labs/lab12.pdf`, `labs/lab13.pdf`). O Laboratório 10 foi remontado a partir dos prints (o `.docx` original não foi preservado) e o Laboratório 14 está marcado como parcial.
 
 ## Referência
 
